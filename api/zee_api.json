@@ -1,1 +1,350 @@
-[]
+[
+  {
+    "name": "Zee Bangla HD",
+    "group": "Entertainment",
+    "url": "https://z5ak-cmaflive.zee5.com/cmaf/live/2105554/ZeeBanglaHDELE/index-connected.m3u8?hdnts=st=1796624187~exp=1796625987~acl=/cmaf/live/2105554/ZeeBanglaHDELE/*~id=GTX-780s_0-9-zeebangla_Z5X_5e9894a05595484589103951e02dbd8f3fb7538da32048ed9c8ffedbff8664f6~hmac=68f4e4ae8d8d9697d2723dc7de655541f64d3c9bf871e8803c39c5903cf3433e&req_id=non-ssai_7c3ea52f-edf5-4861-b747-aa9e818e04f4",
+    "apiby": "@ssk4570"
+  },
+  {
+    "name": "Zee Bangla Sonar",
+    "group": "Movie",
+    "url": "https://z5live-cf.zee5.com/out/v1/ZEE5_Live_Channels/Zee-Bangla-Sonar-SD/master/master.m3u8?hdnts=st=1796624187~exp=1796625987~acl=/out/v1/ZEE5_Live_Channels/Zee-Bangla-Sonar-SD/master/*~id=GTX-780s_0-9-zeebanglacinema_Z5X_5e9894a05595484589103951e02dbd8f3fb7538da32048ed9c8ffedbff8664f6~hmac=d304a76fe0657d9f52c1e02099fd6333bdf461e17037bcffb778b3fc9b2e93c1&req_id=non-ssai_1a44ebea-474e-4bf2-86b8-d389faadf65f",
+    "apiby": "@ssk4570"
+  },
+  {
+    "name": "Zee Bioskop",
+    "group": "Movie",
+    "url": "https://z5live-cf.zee5.com/out/v1/ZEE5_Live_Channels/Zee-Bioskop-Indonesia-SD/master/master.m3u8?hdnts=st=1796624186~exp=1796625986~acl=/out/v1/ZEE5_Live_Channels/Zee-Bioskop-Indonesia-SD/master/*~id=GTX-780s_0-9-zeebioskop_Z5X_5e9894a05595484589103951e02dbd8f3fb7538da32048ed9c8ffedbff8664f6~hmac=ce93e89f1440c7e7b3329c7a7bbc3bbbce384a7e2a09b60ea00b94234297074f&req_id=non-ssai_c4c7ddc4-c30e-42ff-8f0e-6b8371898e1f",
+    "apiby": "@ssk4570"
+  },
+  {
+    "name": "Zee Biskope",
+    "group": "Movie",
+    "url": "https://z5live-cf.zee5.com/out/v1/ZEE5_Live_Channels/Zee-Biskope-SD/master/master.m3u8?hdnts=st=1796624186~exp=1796627186~acl=/out/v1/ZEE5_Live_Channels/Zee-Biskope-SD/master/*~id=2ba4d5a2-15ab-402b-a92a-a49efdd5013e~data=non-ssai_2ba4d5a2-15ab-402b-a92a-a49efdd5013e~hmac=7d86dcdc1e23f5ba6b4a783c1b56933f13229218b657e68f83caf6e989bafb89&req_id=non-ssai_2ba4d5a2-15ab-402b-a92a-a49efdd5013e",
+    "apiby": "@ssk4570"
+  },
+  {
+    "name": "Zee Bollywood",
+    "group": "Movie",
+    "url": "https://z5live-cf.zee5.com/out/v1/ZEE5_Live_Channels/Zee-Bollywood-SD/master/master.m3u8?hdnts=st=1796624187~exp=1796625987~acl=/out/v1/ZEE5_Live_Channels/Zee-Bollywood-SD/master/*~id=GTX-780s_0-9-zeeclassic_Z5X_5e9894a05595484589103951e02dbd8f3fb7538da32048ed9c8ffedbff8664f6~hmac=9485143ecd65ae51dd004c70d881d5522c7b4299b93691c27949186cce5bbac3&req_id=non-ssai_0c73df2a-4c13-4b52-9a13-a31e90f5d6d9",
+    "apiby": "@ssk4570"
+  },
+  {
+    "name": "Zee Business",
+    "group": "News",
+    "url": "https://z5live-cf.zee5.com/out/v1/ZEE5_Live_Channels/Zee-Business-News-SD/master/master.m3u8?hdnts=st=1796624187~exp=1796627187~acl=/out/v1/ZEE5_Live_Channels/Zee-Business-News-SD/master/*~id=62fe6484-b14b-4329-85dd-a57b22692031~data=non-ssai_62fe6484-b14b-4329-85dd-a57b22692031~hmac=05446d0d60bc93168850a04437e6171be2183c726a0198af7d75d3011e273189&req_id=non-ssai_62fe6484-b14b-4329-85dd-a57b22692031",
+    "apiby": "@ssk4570"
+  },
+  {
+    "name": "Zee Cine Classic",
+    "group": "Movie",
+    "url": "https://z5live-cf.zee5.com/zfast/stream/zeecin/playlist.m3u8?hdnts=st=1796624187~exp=1796627187~acl=/zfast/stream/zeecin/*~id=887e253b-4ad7-4442-9fec-df803f4bcece~data=non-ssai_887e253b-4ad7-4442-9fec-df803f4bcece~hmac=4619effe4545c2b3f93827fa222cde2ee58a9037de0df85ba345d10cfd74b4f2&req_id=non-ssai_887e253b-4ad7-4442-9fec-df803f4bcece",
+    "apiby": "@ssk4570"
+  },
+  {
+    "name": "Zee Cinema",
+    "group": "Movie",
+    "url": "https://z5ak-cmaflive.zee5.com/cmaf/live/2105552/ZeeCinemaELE/master.m3u8?hdnts=st=1796624186~exp=1796625986~acl=/cmaf/live/2105552/ZeeCinemaELE/*~id=GTX-780s_0-9-zeecinema_Z5X_5e9894a05595484589103951e02dbd8f3fb7538da32048ed9c8ffedbff8664f6~hmac=3ddc0f450623e6d822fc4bc4856722758d6a214c7b78d716a70747bb573eca92&req_id=non-ssai_d280be2d-83a9-410b-a06d-db4a18fe25c0",
+    "apiby": "@ssk4570"
+  },
+  {
+    "name": "Zee Cinema HD",
+    "group": "Movie",
+    "url": "https://z5ak-cmaflive.zee5.com/cmaf/live/2105540/ZeeCinemaHDELE/index-connected.m3u8?hdnts=st=1796624186~exp=1796625986~acl=/cmaf/live/2105540/ZeeCinemaHDELE/*~id=GTX-780s_0-9-zeecinemahd_Z5X_5e9894a05595484589103951e02dbd8f3fb7538da32048ed9c8ffedbff8664f6~hmac=66f34b675bc002a28591060ca89d36cb60584bd993739bf406889ead8a650137&req_id=non-ssai_c7376c93-ab79-4dfd-924b-57038ed1ff29",
+    "apiby": "@ssk4570"
+  },
+  {
+    "name": "Zee Cinema ME",
+    "group": "Movie",
+    "url": "https://z5live-cf.zee5.com/out/v1/ZEE5_Live_Channels/Zee-Cinema-ME-SD/master/master.m3u8?hdnts=st=1796624186~exp=1796625986~acl=/out/v1/ZEE5_Live_Channels/Zee-Cinema-ME-SD/master/*~id=GTX-780s_0-9-zeecinemaintl_Z5X_5e9894a05595484589103951e02dbd8f3fb7538da32048ed9c8ffedbff8664f6~hmac=49288d6f41bfccf38ab44e62433bd7ce1b2c3055fd8783874ee0351df7e6f253&req_id=non-ssai_737818fa-e0be-4068-8fa4-f87004f8301f",
+    "apiby": "@ssk4570"
+  },
+  {
+    "name": "Zee Cinema UK",
+    "group": "Movie",
+    "url": "https://z5live-cf.zee5.com/out/v1/ZEE5_Live_Channels/Zee-Cinema-UK-SD/master/master.m3u8?hdnts=st=1796624186~exp=1796625986~acl=/out/v1/ZEE5_Live_Channels/Zee-Cinema-UK-SD/master/*~id=GTX-780s_0-9-zeecinemauk_Z5X_5e9894a05595484589103951e02dbd8f3fb7538da32048ed9c8ffedbff8664f6~hmac=277ceefd5f1e2d38f0c6a6a6b4842cf1cbb6fcf831e6e40e6ad97fefd8ea4a07&req_id=non-ssai_444a6154-a521-4c53-9c69-2ac353c43396",
+    "apiby": "@ssk4570"
+  },
+  {
+    "name": "Zee Cinema USA",
+    "group": "Movie",
+    "url": "https://z5live-cf.zee5.com/out/v1/ZEE5_Live_Channels/Zee-Cinema-USA-SD/master/master.m3u8?hdnts=st=1796624186~exp=1796625986~acl=/out/v1/ZEE5_Live_Channels/Zee-Cinema-USA-SD/master/*~id=GTX-780s_0-9-179_Z5X_5e9894a05595484589103951e02dbd8f3fb7538da32048ed9c8ffedbff8664f6~hmac=adf4979ad7c77fd2142fb5d0d5991ffe66d9f734b61a48c2d6b4a39a7a5d84e4&req_id=non-ssai_9e6d2021-33f7-4296-9a1b-1885196caf72",
+    "apiby": "@ssk4570"
+  },
+  {
+    "name": "Zee Cinemalu",
+    "group": "Movie",
+    "url": "https://z5live-cf.zee5.com/out/v1/ZEE5_Live_Channels/Zee-Cinemalu-SD/master/master.m3u8?hdnts=st=1796624186~exp=1796625986~acl=/out/v1/ZEE5_Live_Channels/Zee-Cinemalu-SD/master/*~id=GTX-780s_0-9-9z5383488_Z5X_5e9894a05595484589103951e02dbd8f3fb7538da32048ed9c8ffedbff8664f6~hmac=09afe4b0e6443f15eeb3bdd3c56bfae7b8c235bc122338aadd019a5058334e1b&req_id=non-ssai_e827a7b9-7bf9-4314-9c42-fd4893172fee",
+    "apiby": "@ssk4570"
+  },
+  {
+    "name": "Zee Cinemalu HD",
+    "group": "Movie",
+    "url": "https://z5ak-cmaflive.zee5.com/cmaf/live/2105544/ZeeCinemaluHDELE/index-connected.m3u8?hdnts=st=1796624186~exp=1796625986~acl=/cmaf/live/2105544/ZeeCinemaluHDELE/*~id=GTX-780s_0-9-zeecinemalu_Z5X_5e9894a05595484589103951e02dbd8f3fb7538da32048ed9c8ffedbff8664f6~hmac=c0709ae541b6bc23ded5bb47791cd1fdf39ba1491369c61af06f0477eebec78e&req_id=non-ssai_35fdf402-257f-4f1a-abaf-a3df9790890b",
+    "apiby": "@ssk4570"
+  },
+  {
+    "name": "Zee Classic",
+    "group": "Movie",
+    "url": "https://z5live-cf.zee5.com/out/v1/ZEE5_Live_Channels/Zee-Classic-SD/master/master.m3u8?hdnts=st=1796624186~exp=1796625986~acl=/out/v1/ZEE5_Live_Channels/Zee-Classic-SD/master/*~id=GTX-780s_0-9-176_Z5X_5e9894a05595484589103951e02dbd8f3fb7538da32048ed9c8ffedbff8664f6~hmac=2a04cd8f9f031fed5e901f058612072c701ab0e837fb397c6a1aa367e4444207&req_id=non-ssai_fc0d1d68-16fb-475a-bfc4-e4591c6c7a79",
+    "apiby": "@ssk4570"
+  },
+  {
+    "name": "Zee Delhi NCR Haryana",
+    "group": "News",
+    "url": "https://z5live-cf.zee5.com/out/v1/ZEE5_Live_Channels/Zee-DelhiNCRHaryana-News-SD/master/master.m3u8?hdnts=st=1796624185~exp=1796627185~acl=/out/v1/ZEE5_Live_Channels/Zee-DelhiNCRHaryana-News-SD/master/*~id=1660eb0d-27bc-42c5-b2b4-1719ab045a13~data=non-ssai_1660eb0d-27bc-42c5-b2b4-1719ab045a13~hmac=3de2eb0c1467a7a3b74948a106b0a32b016730e03849959971c24c473e20ff32&req_id=non-ssai_1660eb0d-27bc-42c5-b2b4-1719ab045a13",
+    "apiby": "@ssk4570"
+  },
+  {
+    "name": "Zee Kannada",
+    "group": "Entertainment",
+    "url": "https://z5live-cf.zee5.com/out/v1/ZEE5_Live_Channels/Zee-Kannada-SD/master/master.m3u8?hdnts=st=1796624185~exp=1796625985~acl=/out/v1/ZEE5_Live_Channels/Zee-Kannada-SD/master/*~id=GTX-780s_0-9-9z5383466_Z5X_5e9894a05595484589103951e02dbd8f3fb7538da32048ed9c8ffedbff8664f6~hmac=89d73b83aa61a8d5ae6f2690fb944422e80f646bc2d8fae3e1e3602ca1f4a977&req_id=non-ssai_6f1bdea6-fe0c-4728-b625-114e18eb178b",
+    "apiby": "@ssk4570"
+  },
+  {
+    "name": "Zee Kannada HD",
+    "group": "Entertainment",
+    "url": "https://z5ak-cmaflive.zee5.com/cmaf/live/2105555/ZeeKannadaHDELE/index-connected.m3u8?hdnts=st=1796624185~exp=1796625985~acl=/cmaf/live/2105555/ZeeKannadaHDELE/*~id=GTX-780s_0-9-zeekannada_Z5X_5e9894a05595484589103951e02dbd8f3fb7538da32048ed9c8ffedbff8664f6~hmac=c01b61df2df083aca9ff661a22ccbe33586c1c93b6becdb2377204c72f3b00e8&req_id=non-ssai_b8238ab3-8a76-4fd9-8934-a9bbe21e2c98",
+    "apiby": "@ssk4570"
+  },
+  {
+    "name": "Zee Keralam HD",
+    "group": "Entertainment",
+    "url": "https://z5ak-cmaflive.zee5.com/cmaf/live/2105529/ZeeKeralamHDELE/index-connected.m3u8?hdnts=st=1796624185~exp=1796625985~acl=/cmaf/live/2105529/ZeeKeralamHDELE/*~id=GTX-780s_0-9-129_Z5X_5e9894a05595484589103951e02dbd8f3fb7538da32048ed9c8ffedbff8664f6~hmac=201fc7a5e2f4b62485db9939d571935a6835135aa1f7773ec08a2261dce9bae2&req_id=non-ssai_942f2467-a00d-4a76-8721-a4887399931d",
+    "apiby": "@ssk4570"
+  },
+  {
+    "name": "Zee Madhya Pradesh Chhattisgarh",
+    "group": "News",
+    "url": "https://z5live-cf.zee5.com/out/v1/ZEE5_Live_Channels/Zee-Madhya-Pradesh-Chhattisgarh-SD/master/master.m3u8?hdnts=st=1796624185~exp=1796627185~acl=/out/v1/ZEE5_Live_Channels/Zee-Madhya-Pradesh-Chhattisgarh-SD/master/*~id=a52d6937-c2ae-47ba-b392-9f90b888ec13~data=non-ssai_a52d6937-c2ae-47ba-b392-9f90b888ec13~hmac=b92d817dc5de544ccb928654caa127a2dac83268eef157c88bfde144dda2b316&req_id=non-ssai_a52d6937-c2ae-47ba-b392-9f90b888ec13",
+    "apiby": "@ssk4570"
+  },
+  {
+    "name": "Zee Marathi",
+    "group": "Entertainment",
+    "url": "https://z5live-cf.zee5.com/out/v1/ZEE5_Live_Channels/Zee-Marathi-SD/master/master.m3u8?hdnts=st=1796624185~exp=1796625985~acl=/out/v1/ZEE5_Live_Channels/Zee-Marathi-SD/master/*~id=GTX-780s_0-9-9z5383486_Z5X_5e9894a05595484589103951e02dbd8f3fb7538da32048ed9c8ffedbff8664f6~hmac=b473f0dc4c65f81a53abfaa479fc77f60f5425cebd1888bc4521bc3a4ebbb722&req_id=non-ssai_73c61c50-324a-45c7-968b-0478fc91a156",
+    "apiby": "@ssk4570"
+  },
+  {
+    "name": "Zee Marathi HD",
+    "group": "Entertainment",
+    "url": "https://z5ak-cmaflive.zee5.com/cmaf/live/2105520/ZeeMarathiHDELE/index-connected.m3u8?hdnts=st=1796624185~exp=1796625985~acl=/cmaf/live/2105520/ZeeMarathiHDELE/*~id=GTX-780s_0-9-zeemarathi_Z5X_5e9894a05595484589103951e02dbd8f3fb7538da32048ed9c8ffedbff8664f6~hmac=57c0622d488c07bd7b39a2499cfe22bb5cd61acea72cc7f64a89c74898278bd3&req_id=non-ssai_24b38644-d69e-4ac8-bac7-11525a7f4bad",
+    "apiby": "@ssk4570"
+  },
+  {
+    "name": "Zee Marathi USA",
+    "group": "Entertainment",
+    "url": "https://z5live-cf.zee5.com/out/v1/ZEE5_Live_Channels/Zee-Marathi-USA-SD/master/master.m3u8?hdnts=st=1796624186~exp=1796625986~acl=/out/v1/ZEE5_Live_Channels/Zee-Marathi-USA-SD/master/*~id=GTX-780s_0-9-channel_926372368_Z5X_5e9894a05595484589103951e02dbd8f3fb7538da32048ed9c8ffedbff8664f6~hmac=8102776b303410d1463afd5fa0d5b2086d4f7b28fb5f21dd5a1e9b59a6f90dd4&req_id=non-ssai_867ff0b9-5877-4738-a2c0-5da7f5db2729",
+    "apiby": "@ssk4570"
+  },
+  {
+    "name": "Zee News",
+    "group": "News",
+    "url": "https://z5ak-cmaflive.zee5.com/cmaf/live/2105510/ZEENEWSELE/master.m3u8?hdnts=st=1796624186~exp=1796627186~acl=/cmaf/live/2105510/ZEENEWSELE/*~id=d65d860d-dd33-4922-b8c0-b1ce75ca48fa~data=non-ssai_d65d860d-dd33-4922-b8c0-b1ce75ca48fa~hmac=eef2be7b85218658ac3628141c5015f5790c0058c864aade998cf58fe6604e78&req_id=non-ssai_d65d860d-dd33-4922-b8c0-b1ce75ca48fa",
+    "apiby": "@ssk4570"
+  },
+  {
+    "name": "Zee News Kannada",
+    "group": "News",
+    "url": "https://z5live-cf.zee5.com/out/v1/ZEE5_Live_Channels/Zee-News-Kannada-SD/master/master.m3u8?hdnts=st=1796624185~exp=1796627185~acl=/out/v1/ZEE5_Live_Channels/Zee-News-Kannada-SD/master/*~id=fc6122ce-2ff5-4239-9990-96fef8c19013~data=non-ssai_fc6122ce-2ff5-4239-9990-96fef8c19013~hmac=4f23aa55b20415bb5b11d290e5866bad4a0c073f2ab6c802c60b9d77926b8347&req_id=non-ssai_fc6122ce-2ff5-4239-9990-96fef8c19013",
+    "apiby": "@ssk4570"
+  },
+  {
+    "name": "Zee News Telugu",
+    "group": "News",
+    "url": "https://z5live-cf.zee5.com/out/v1/ZEE5_Live_Channels/Zee-News-Telugu-SD/master/master.m3u8?hdnts=st=1796624185~exp=1796627185~acl=/out/v1/ZEE5_Live_Channels/Zee-News-Telugu-SD/master/*~id=2f9d9d8a-6ba0-4757-9dea-4445c03b5931~data=non-ssai_2f9d9d8a-6ba0-4757-9dea-4445c03b5931~hmac=9a9516711e8144900dcb6073c13c84a0063da75092a717dc850487e4be938759&req_id=non-ssai_2f9d9d8a-6ba0-4757-9dea-4445c03b5931",
+    "apiby": "@ssk4570"
+  },
+  {
+    "name": "Zee News Uttar Pradesh Uttrakhand",
+    "group": "News",
+    "url": "https://z5live-cf.zee5.com/out/v1/ZEE5_Live_Channels/Zee-News-UttarPradesh-Uttrakhand-SD/master/master.m3u8?hdnts=st=1796624185~exp=1796627185~acl=/out/v1/ZEE5_Live_Channels/Zee-News-UttarPradesh-Uttrakhand-SD/master/*~id=b6615f36-3015-45d8-bcc3-402621e56395~data=non-ssai_b6615f36-3015-45d8-bcc3-402621e56395~hmac=cac53bb9526810447ec0b3ab082a9787eaa61e64fa64c74031bb4379d369f5d0&req_id=non-ssai_b6615f36-3015-45d8-bcc3-402621e56395",
+    "apiby": "@ssk4570"
+  },
+  {
+    "name": "Zee One",
+    "group": "Entertainment",
+    "url": "https://4bc5d2b3.wurl.com/v1/asia_tv_limited_zeeworld_1/ohlscdn_us/latest/main/hls/playlist.m3u8?hdnts=st=1796624185~exp=1796627185~acl=/v1/asia_tv_limited_zeeworld_1/ohlscdn_us/latest/main/hls/*~id=cc72af9f-726d-4835-bf49-78ed6b286ff4~data=non-ssai_cc72af9f-726d-4835-bf49-78ed6b286ff4~hmac=822bd8a818b335a5aea11869e5e74c6bae688567e1af8d81703da7c54ebc2c79&req_id=non-ssai_cc72af9f-726d-4835-bf49-78ed6b286ff4",
+    "apiby": "@ssk4570"
+  },
+  {
+    "name": "Zee One French",
+    "group": "Entertainment",
+    "url": "https://68c95fec.wurl.com/v1/asia_tv_limited_zeemagic_1/ohlscdn_us/latest/main/hls/playlist.m3u8?hdnts=st=1796624185~exp=1796627185~acl=/v1/asia_tv_limited_zeemagic_1/ohlscdn_us/latest/main/hls/*~id=72868843-18f7-476e-b3f2-5b23e7b25965~data=non-ssai_72868843-18f7-476e-b3f2-5b23e7b25965~hmac=cec558f0cfe47970e379985a160aeaffe19c56b47252cc96809dcdbc9bde43e4&req_id=non-ssai_72868843-18f7-476e-b3f2-5b23e7b25965",
+    "apiby": "@ssk4570"
+  },
+  {
+    "name": "Zee One German",
+    "group": "Entertainment",
+    "url": "https://988fd7ad.wurl.com/v1/asiatvlimited_zeeone_1/ohlscdn_us/latest/main/hls/playlist.m3u8?hdnts=st=1796624185~exp=1796627185~acl=/v1/asiatvlimited_zeeone_1/ohlscdn_us/latest/main/hls/*~id=5365a5d0-4535-41e9-a0a5-e547e22df0cd~data=non-ssai_5365a5d0-4535-41e9-a0a5-e547e22df0cd~hmac=1553f53a58715c0aa5bbe2fd5eff041b430eab0b750223967712ef718de4357d&req_id=non-ssai_5365a5d0-4535-41e9-a0a5-e547e22df0cd",
+    "apiby": "@ssk4570"
+  },
+  {
+    "name": "Zee Power HD",
+    "group": "Entertainment",
+    "url": "https://z5ak-cmaflive.zee5.com/cmaf/live/2105542/ZeePiccharHDELE/index-connected.m3u8?hdnts=st=1796624185~exp=1796625985~acl=/cmaf/live/2105542/ZeePiccharHDELE/*~id=GTX-780s_0-9-241_Z5X_5e9894a05595484589103951e02dbd8f3fb7538da32048ed9c8ffedbff8664f6~hmac=bd1a356164a68d9b9ee2f462fef6e19c81e5dddb553eaa618b4628f6edec2705&req_id=non-ssai_b828cc64-509d-4f0e-be9d-1ce010561f68",
+    "apiby": "@ssk4570"
+  },
+  {
+    "name": "Zee Punjab Haryana Himachal Pradesh",
+    "group": "News",
+    "url": "https://z5live-cf.zee5.com/out/v1/ZEE5_Live_Channels/Zee-Punjab-Haryana-Himachal-Pradesh-SD/master/master.m3u8?hdnts=st=1796624185~exp=1796627185~acl=/out/v1/ZEE5_Live_Channels/Zee-Punjab-Haryana-Himachal-Pradesh-SD/master/*~id=6c6f21f0-feda-4183-aae8-a71c59ad907f~data=non-ssai_6c6f21f0-feda-4183-aae8-a71c59ad907f~hmac=80ee5d7eabb4d8b704167ac2b59b62a059a9b6785ab80162e1ae5abc47656ed3&req_id=non-ssai_6c6f21f0-feda-4183-aae8-a71c59ad907f",
+    "apiby": "@ssk4570"
+  },
+  {
+    "name": "Zee Punjabi",
+    "group": "Entertainment",
+    "url": "https://z5live-cf.zee5.com/out/v1/ZEE5_Live_Channels/Zee-Punjabi-SD/master/master.m3u8?hdnts=st=1796624184~exp=1796625984~acl=/out/v1/ZEE5_Live_Channels/Zee-Punjabi-SD/master/*~id=GTX-780s_0-9-215_Z5X_5e9894a05595484589103951e02dbd8f3fb7538da32048ed9c8ffedbff8664f6~hmac=74700d668d07a04832105223d37dc44d4d949e101a1062346f11933543bf6615&req_id=non-ssai_a19f28e8-0c5f-40fd-a729-cb00a9af7add",
+    "apiby": "@ssk4570"
+  },
+  {
+    "name": "Zee Punjabi HD UK",
+    "group": "Entertainment",
+    "url": "https://z5live-cf.zee5.com/out/v1/ZEE5_Live_Channels/Zee-Punjabi-UK/index-connected/index-connected.m3u8?hdnts=st=1796624184~exp=1796625984~acl=/out/v1/ZEE5_Live_Channels/Zee-Punjabi-UK/index-connected/*~id=GTX-780s_0-9-9z5950417_Z5X_5e9894a05595484589103951e02dbd8f3fb7538da32048ed9c8ffedbff8664f6~hmac=0a31c957b0fefe2c3266069a6412024b6628d5f38d9b6d6213f8fa19e6e4aed3&req_id=non-ssai_5f9a7570-bbbb-4aa3-918e-ef5f0c6ae6d0",
+    "apiby": "@ssk4570"
+  },
+  {
+    "name": "Zee Rajasthan News",
+    "group": "News",
+    "url": "https://z5live-cf.zee5.com/out/v1/ZEE5_Live_Channels/Zee-Rajasthan-News-SD/master/master.m3u8?hdnts=st=1796624185~exp=1796627185~acl=/out/v1/ZEE5_Live_Channels/Zee-Rajasthan-News-SD/master/*~id=0bb28432-71df-43b2-814c-8a0385504b2e~data=non-ssai_0bb28432-71df-43b2-814c-8a0385504b2e~hmac=a8974fc1dca7355266cc3c435cee0f321c0053ff5597c903448f63a36ec162cf&req_id=non-ssai_0bb28432-71df-43b2-814c-8a0385504b2e",
+    "apiby": "@ssk4570"
+  },
+  {
+    "name": "Zee Sarthak",
+    "group": "Entertainment",
+    "url": "https://z5live-cf.zee5.com/out/v1/ZEE5_Live_Channels/Zee-Sarthak-SD/master/master.m3u8?hdnts=st=1796624184~exp=1796625984~acl=/out/v1/ZEE5_Live_Channels/Zee-Sarthak-SD/master/*~id=GTX-780s_0-9-sarthaktv_Z5X_5e9894a05595484589103951e02dbd8f3fb7538da32048ed9c8ffedbff8664f6~hmac=7c005fff06373bfed5f87a65f7824c74de8c63f22afdab47ca20a79e197a556c&req_id=non-ssai_864da29b-f67b-4dde-9b5c-10d49d49b980",
+    "apiby": "@ssk4570"
+  },
+  {
+    "name": "Zee South Flix",
+    "group": "South dubbed",
+    "url": "https://z5live-cf.zee5.com/zfast/stream/zeesfl/playlist.m3u8?hdnts=st=1796624184~exp=1796627184~acl=/zfast/stream/zeesfl/*~id=0e93bfe1-e884-44f5-9412-da50f1a0bebf~data=non-ssai_0e93bfe1-e884-44f5-9412-da50f1a0bebf~hmac=ad579f67f4385d60db51d59af8a9928d0e3b6425e74fb80a7dc9509adaebbeb0&req_id=non-ssai_0e93bfe1-e884-44f5-9412-da50f1a0bebf",
+    "apiby": "@ssk4570"
+  },
+  {
+    "name": "Zee Talkies",
+    "group": "Movie",
+    "url": "https://z5live-cf.zee5.com/out/v1/ZEE5_Live_Channels/Zee-Talkies-SD/master/master.m3u8?hdnts=st=1796624184~exp=1796625984~acl=/out/v1/ZEE5_Live_Channels/Zee-Talkies-SD/master/*~id=GTX-780s_0-9-9z5383489_Z5X_5e9894a05595484589103951e02dbd8f3fb7538da32048ed9c8ffedbff8664f6~hmac=e97b0d8db305e1bac2ccb8dde9d09f0357a72421ffbc0d932568e5e4e7d511b0&req_id=non-ssai_11e0fd02-6c7d-47a5-a65a-5a1e97c41b5b",
+    "apiby": "@ssk4570"
+  },
+  {
+    "name": "Zee Talkies HD",
+    "group": "Movie",
+    "url": "https://z5ak-cmaflive.zee5.com/cmaf/live/2105519/ZeeTalkiesHDELE/index-connected.m3u8?hdnts=st=1796624185~exp=1796625985~acl=/cmaf/live/2105519/ZeeTalkiesHDELE/*~id=GTX-780s_0-9-zeetalkies_Z5X_5e9894a05595484589103951e02dbd8f3fb7538da32048ed9c8ffedbff8664f6~hmac=b38328fd64dd27f53252cc9bad4d7ca453600fcc0f6d7d2aba30ca473bcf38b3&req_id=non-ssai_d4f591b2-b62f-4815-8224-a25cf56acbd0",
+    "apiby": "@ssk4570"
+  },
+  {
+    "name": "Zee Tamil",
+    "group": "Entertainment",
+    "url": "https://z5live-cf.zee5.com/out/v1/ZEE5_Live_Channels/Zee-Tamil-SD/master/master.m3u8?hdnts=st=1796624184~exp=1796625984~acl=/out/v1/ZEE5_Live_Channels/Zee-Tamil-SD/master/*~id=GTX-780s_0-9-9z5383487_Z5X_5e9894a05595484589103951e02dbd8f3fb7538da32048ed9c8ffedbff8664f6~hmac=a45d66bee69d46c40150deefcfe0ce465a8a3075f877adb9b39dba6a1abc50aa&req_id=non-ssai_43632f28-dd7f-488d-9c78-3d3c370616f9",
+    "apiby": "@ssk4570"
+  },
+  {
+    "name": "Zee Tamil HD",
+    "group": "Entertainment",
+    "url": "https://z5ak-cmaflive.zee5.com/cmaf/live/2105530/ZeeTamilHDELE/index-connected.m3u8?hdnts=st=1796624185~exp=1796625985~acl=/cmaf/live/2105530/ZeeTamilHDELE/*~id=GTX-780s_0-9-zeetamil_Z5X_5e9894a05595484589103951e02dbd8f3fb7538da32048ed9c8ffedbff8664f6~hmac=39d1cbc388b7bdad2e30be577dd31d463d1dc1d329319e791bfa57db34fc2104&req_id=non-ssai_414633d8-46e2-4d76-b2f0-2c98b815c54e",
+    "apiby": "@ssk4570"
+  },
+  {
+    "name": "Zee Tamil HD APAC",
+    "group": "Entertainment",
+    "url": "https://z5live-cf.zee5.com/out/v1/ZEE5_Live_Channels/Zee-Tamil-APAC-HD/index-connected/index-connected.m3u8?hdnts=st=1796624184~exp=1796625984~acl=/out/v1/ZEE5_Live_Channels/Zee-Tamil-APAC-HD/index-connected/*~id=GTX-780s_0-9-360_Z5X_5e9894a05595484589103951e02dbd8f3fb7538da32048ed9c8ffedbff8664f6~hmac=d8415b04c3ac46c9f3f876f89e97da66e8984a86222233fc9c89ab29abd7fc5d&req_id=non-ssai_58daad3d-99d0-4ec7-bfe4-4dddb4e6e9ba",
+    "apiby": "@ssk4570"
+  },
+  {
+    "name": "Zee Telugu",
+    "group": "Entertainment",
+    "url": "https://z5ak-cmaflive.zee5.com/cmaf/live/2105179/ZeeTeluguELE/master.m3u8?hdnts=st=1796624184~exp=1796625984~acl=/cmaf/live/2105179/ZeeTeluguELE/*~id=GTX-780s_0-9-9z5383485_Z5X_5e9894a05595484589103951e02dbd8f3fb7538da32048ed9c8ffedbff8664f6~hmac=109cfbbf8b0253fa63028716b11acc88f4179019d638e5bf2bfaf1753f630741&req_id=non-ssai_9d8507c8-8b71-43aa-b90e-f9773b38f116",
+    "apiby": "@ssk4570"
+  },
+  {
+    "name": "Zee Telugu HD",
+    "group": "Entertainment",
+    "url": "https://z5ak-cmaflive.zee5.com/cmaf/live/2105545/ZeeTeluguHDELE/index-connected.m3u8?hdnts=st=1796624184~exp=1796625984~acl=/cmaf/live/2105545/ZeeTeluguHDELE/*~id=GTX-780s_0-9-zeetelugu_Z5X_5e9894a05595484589103951e02dbd8f3fb7538da32048ed9c8ffedbff8664f6~hmac=765cf89ad8b285c69123cc43dd9f15230e76770004db1854fd1689ef14a41e1d&req_id=non-ssai_b04d1ed0-9a48-48f6-9b16-f26351f38123",
+    "apiby": "@ssk4570"
+  },
+  {
+    "name": "Zee Thirai HD",
+    "group": "Movie",
+    "url": "https://z5ak-cmaflive.zee5.com/cmaf/live/2105172/ZeeThiraiHDELE/index-connected.m3u8?hdnts=st=1796624184~exp=1796625984~acl=/cmaf/live/2105172/ZeeThiraiHDELE/*~id=GTX-780s_0-9-224_Z5X_5e9894a05595484589103951e02dbd8f3fb7538da32048ed9c8ffedbff8664f6~hmac=c27f8769226cbddc1fc937131249240dd34e774483b347444b422bc5c55c0b34&req_id=non-ssai_1898c90c-a60d-4a47-9c36-b67e91deb2ed",
+    "apiby": "@ssk4570"
+  },
+  {
+    "name": "Zee TV",
+    "group": "Entertainment",
+    "url": "https://z5ak-cmaflive.zee5.com/cmaf/live/2105536/ZeeTVELE/master.m3u8?hdnts=st=1796624184~exp=1796625984~acl=/cmaf/live/2105536/ZeeTVELE/*~id=GTX-780s_0-9-zeetv_Z5X_5e9894a05595484589103951e02dbd8f3fb7538da32048ed9c8ffedbff8664f6~hmac=9d1493588c8c3f8c46e8ffdc668bd22dfc45c9d11f77e5ab3b6089a5e10ff10d&req_id=non-ssai_4183f597-5166-4e2d-955d-32b210457139",
+    "apiby": "@ssk4570"
+  },
+  {
+    "name": "Zee TV APAC HD",
+    "group": "Entertainment",
+    "url": "https://z5live-cf.zee5.com/out/v1/ZEE5_Live_Channels/Zee-TV-APAC-HD/index-connected/index-connected.m3u8?hdnts=st=1796624184~exp=1796625984~acl=/out/v1/ZEE5_Live_Channels/Zee-TV-APAC-HD/index-connected/*~id=GTX-780s_0-9-zeetvapac_Z5X_5e9894a05595484589103951e02dbd8f3fb7538da32048ed9c8ffedbff8664f6~hmac=626b8e7343ab5a6ede103b92ac4fa6165790f887db4d9172be16b9c80bea2179&req_id=non-ssai_8e2ea175-6249-4d79-8a31-14d041fa3695",
+    "apiby": "@ssk4570"
+  },
+  {
+    "name": "Zee TV DE",
+    "group": "Entertainment",
+    "url": "https://f46c8694.wurl.com/v1/asia_tv_limited_zeetvhdukgermany_1/ohlscdn_us/latest/main/hls/playlist.m3u8?hdnts=st=1796624183~exp=1796627183~acl=/v1/asia_tv_limited_zeetvhdukgermany_1/ohlscdn_us/latest/main/hls/*~id=048e28e2-4cec-40b6-a54b-9c921cce1427~data=non-ssai_048e28e2-4cec-40b6-a54b-9c921cce1427~hmac=82450df9dcb7d00ddfe7cddf2a3032494ea8bf5c2e98a672b14b003d74e790e5&req_id=non-ssai_048e28e2-4cec-40b6-a54b-9c921cce1427",
+    "apiby": "@ssk4570"
+  },
+  {
+    "name": "Zee TV HD",
+    "group": "Entertainment",
+    "url": "https://z5ak-cmaflive.zee5.com/cmaf/live/2105531/ZeeTVHDMSLELE/index-connected.m3u8?hdnts=st=1796624183~exp=1796625983~acl=/cmaf/live/2105531/ZeeTVHDMSLELE/*~id=GTX-780s_0-9-zeetvhd_Z5X_5e9894a05595484589103951e02dbd8f3fb7538da32048ed9c8ffedbff8664f6~hmac=07e47ef71da642e61158d8fab6c1d97f73140d2961f3c737d8251a5918eab9cc&req_id=non-ssai_7364daa6-c90e-4eb4-a3e9-d74ba64b882d",
+    "apiby": "@ssk4570"
+  },
+  {
+    "name": "Zee TV HD Canada",
+    "group": "Entertainment",
+    "url": "https://z5live-cf.zee5.com/out/v1/ZEE5_Live_Channels/Zee-TV-Canada-HD/index-connected/index-connected.m3u8?hdnts=st=1796624184~exp=1796625984~acl=/out/v1/ZEE5_Live_Channels/Zee-TV-Canada-HD/index-connected/*~id=GTX-780s_0-9-channel_1017420475_Z5X_5e9894a05595484589103951e02dbd8f3fb7538da32048ed9c8ffedbff8664f6~hmac=cd08da1392074a612ffd8bb814b01a5054da473d05b3da0061961ffe6514b693&req_id=non-ssai_3a0ede84-b7cf-41df-9f8a-0f72b22565c9",
+    "apiby": "@ssk4570"
+  },
+  {
+    "name": "Zee TV HD UK",
+    "group": "Entertainment",
+    "url": "https://z5live-cf.zee5.com/out/v1/ZEE5_Live_Channels/Zee-TV-UK-HD/index-connected/index-connected.m3u8?hdnts=st=1796624184~exp=1796625984~acl=/out/v1/ZEE5_Live_Channels/Zee-TV-UK-HD/index-connected/*~id=GTX-780s_0-9-zeetvuk_Z5X_5e9894a05595484589103951e02dbd8f3fb7538da32048ed9c8ffedbff8664f6~hmac=814990bb63cf6871500e3786019f0e0922c70e5ecdb5af19feb6622eee73cac4&req_id=non-ssai_a6d506e6-2976-4e2b-b072-517c5ca17952",
+    "apiby": "@ssk4570"
+  },
+  {
+    "name": "Zee TV HD USA",
+    "group": "Entertainment",
+    "url": "https://z5live-cf.zee5.com/out/v1/ZEE5_Live_Channels/ZEE-TV-USA-HD/index-connected/index-connected.m3u8?hdnts=st=1796624184~exp=1796625984~acl=/out/v1/ZEE5_Live_Channels/ZEE-TV-USA-HD/index-connected/*~id=GTX-780s_0-9-channel_341994370_Z5X_5e9894a05595484589103951e02dbd8f3fb7538da32048ed9c8ffedbff8664f6~hmac=3ba0caa2ef1a3717dc90771e4ed6a59e27a08da380b707f83297e3ac3e435699&req_id=non-ssai_2e9397c2-fa61-4f93-b2ae-ecebf38ba426",
+    "apiby": "@ssk4570"
+  },
+  {
+    "name": "Zee TV ME",
+    "group": "Entertainment",
+    "url": "https://z5live-cf.zee5.com/out/v1/ZEE5_Live_Channels/Zee-TV-ME-HD/index-connected/index-connected.m3u8?hdnts=st=1796624184~exp=1796625984~acl=/out/v1/ZEE5_Live_Channels/Zee-TV-ME-HD/index-connected/*~id=GTX-780s_0-9-tvme_Z5X_5e9894a05595484589103951e02dbd8f3fb7538da32048ed9c8ffedbff8664f6~hmac=b0a6802611ae1c8fd5e2ab7597a96fbb0ac974994dbba47a0da77e3724207e8f&req_id=non-ssai_126ebebe-b4fa-48ec-85f1-49d5301920ee",
+    "apiby": "@ssk4570"
+  },
+  {
+    "name": "Zee TV USA",
+    "group": "Entertainment",
+    "url": "https://z5live-cf.zee5.com/out/v1/ZEE5_Live_Channels/Zee-TV-USA-SD/master/master.m3u8?hdnts=st=1796624183~exp=1796625983~acl=/out/v1/ZEE5_Live_Channels/Zee-TV-USA-SD/master/*~id=GTX-780s_0-9-channel_1586895760_Z5X_5e9894a05595484589103951e02dbd8f3fb7538da32048ed9c8ffedbff8664f6~hmac=5a397883b688d488142ef8f8461e1212d94c3461e800a6f7571fdcb50ff31d44&req_id=non-ssai_2a396bf9-a666-438c-a733-7dc1ad024ccf",
+    "apiby": "@ssk4570"
+  },
+  {
+    "name": "Zee Yuva",
+    "group": "Entertainment",
+    "url": "https://z5live-cf.zee5.com/out/v1/ZEE5_Live_Channels/Zee-Yuva-SD/master/master.m3u8?hdnts=st=1796624183~exp=1796625983~acl=/out/v1/ZEE5_Live_Channels/Zee-Yuva-SD/master/*~id=GTX-780s_0-9-zeeyuva_Z5X_5e9894a05595484589103951e02dbd8f3fb7538da32048ed9c8ffedbff8664f6~hmac=d6fcfc07941890703b32094898974ca04a410a64a53a62f937b7a51efadf618f&req_id=non-ssai_7879b2cb-3841-4ba3-b6c1-abf40c1aad34",
+    "apiby": "@ssk4570"
+  },
+  {
+    "name": "Zee Zest HD",
+    "group": "Lifestyle",
+    "url": "https://z5live-cf.zee5.com/out/v1/ZEE5_Live_Channels/Zee-Zest-HD/index-connected/index-connected.m3u8?hdnts=st=1796624184~exp=1796625984~acl=/out/v1/ZEE5_Live_Channels/Zee-Zest-HD/index-connected/*~id=GTX-780s_0-9-348_Z5X_5e9894a05595484589103951e02dbd8f3fb7538da32048ed9c8ffedbff8664f6~hmac=8cf5b8f5fd5c07c6385494ee0087f944ce28a740425fbd7836cfe7f881a5d5ff&req_id=non-ssai_27300eb1-c638-4118-83af-41bf2373414a",
+    "apiby": "@ssk4570"
+  },
+  {
+    "name": "Zing",
+    "group": "Music",
+    "url": "https://z5live-cf.zee5.com/out/v1/ZEE5_Live_Channels/Zing-SD/master/master.m3u8?hdnts=st=1796624183~exp=1796625983~acl=/out/v1/ZEE5_Live_Channels/Zing-SD/master/*~id=GTX-780s_0-9-zing_Z5X_5e9894a05595484589103951e02dbd8f3fb7538da32048ed9c8ffedbff8664f6~hmac=602eea640666b92ed0dc8bebd065726820d9390a2eeed96dcdfdaa29f80682c6&req_id=non-ssai_6a37aba4-e2a6-4f8c-9f2a-0faaabe264cb",
+    "apiby": "@ssk4570"
+  },
+  {
+    "name": "Zing USA",
+    "group": "Music",
+    "url": "https://z5live-cf.zee5.com/out/v1/ZEE5_Live_Channels/Zing-USA-SD/master/master.m3u8?hdnts=st=1796624184~exp=1796625984~acl=/out/v1/ZEE5_Live_Channels/Zing-USA-SD/master/*~id=GTX-780s_0-9-channel_1643519345_Z5X_5e9894a05595484589103951e02dbd8f3fb7538da32048ed9c8ffedbff8664f6~hmac=2afd88338548bc00ebba4e011742625fd7cc33cf742fe69ed9db2b157f0afe77&req_id=non-ssai_3fdce425-c8aa-442e-80f0-628a05d39b34",
+    "apiby": "@ssk4570"
+  }
+]
